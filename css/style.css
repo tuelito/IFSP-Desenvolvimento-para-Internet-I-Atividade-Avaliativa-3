@@ -1,0 +1,42 @@
+/* Estilos customizados do projeto */
+:root{
+  /* Usar imagem local `memória-baianas.jpg` presente em img/ */
+  --hero-bg: linear-gradient(0deg, rgba(0,0,0,0.45), rgba(0,0,0,0.25)), url('../img/memória-baianas.jpg');
+}
+}
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
+.hero {
+  background-image: var(--hero-bg);
+  background-size: cover;
+  background-position: center;
+  min-height: 40vh;
+}
+.hero .container {
+  padding: 4rem 0;
+}
+.gallery img {
+  cursor: pointer;
+  transition: transform 0.18s ease-in-out;
+}
+.gallery img:hover {
+  transform: scale(1.03);
+}
+.ratio iframe {
+  border: 0;
+}
+/* Ajustes para footer e títulos */
+footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+h2 {
+  margin-top: 0.25rem;
+}
+
+@media (max-width: 576px) {
+  .hero .display-4 {
+    font-size: 1.6rem;
+  }
+}

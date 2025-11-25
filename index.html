@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Museu Afro - Memória e Cultura</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="#">Museu Afro</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#sobre">Sobre</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#tempo">Linha do Tempo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#acervo">Acervo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#museu">Museu Virtual</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#recursos">Recursos</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero text-white text-center d-flex align-items-center">
+      <div class="container">
+        <h1 class="display-4">Memória Afro-Brasileira</h1>
+        <p class="lead">
+          Preservar, estudar e divulgar a história e a cultura afro-brasileira.
+        </p>
+        <a href="#sobre" class="btn btn-primary">Saiba Mais</a>
+      </div>
+    </header>
+
+    <main class="container my-5">
+      <section id="sobre" class="mb-5">
+        <h2>Sobre o projeto</h2>
+        <p>
+          Este site apresenta conteúdos inspirados no Museu Afro Digital da
+          Memória Africana e Afro-Brasileira e na Lei Federal nº 10.639/2003 que
+          determina o ensino da história e cultura afro-brasileira nas escolas.
+          O objetivo é destacar a importância da preservação de coleções
+          documentais, imagens e registros audiovisuais para a promoção da
+          memória e do debate social.
+        </p>
+        <div class="row">
+          <div class="col-md-6">
+            <h3>Objetivos</h3>
+            <ul>
+              <li>Preservar registros históricos.</li>
+              <li>Divulgar a cultura afro-brasileira.</li>
+              <li>
+                Fornecer recursos educativos para escolas e pesquisadores.
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <h3>Instituições</h3>
+            <p>
+              Projetos como o da Unicamp e UFBA apontam para a necessidade de
+              revisar coleções, sistemas de indexação e políticas institucionais
+              que priorizem a <em>questão negra</em> e a luta contra a
+              discriminação racial.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="tempo" class="mb-5">
+        <h2>Linha do Tempo (selecionada)</h2>
+        <div class="table-responsive">
+          <table class="table table-striped">
+            <thead>
+              <tr>
+                <th>Ano</th>
+                <th>Evento</th>
+                <th>Importância</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2003</td>
+                <td>Lei nº 10.639/2003</td>
+                <td>
+                  Incorporação da história e cultura afro-brasileira nos
+                  currículos escolares.
+                </td>
+              </tr>
+              <tr>
+                <td>2010</td>
+                <td>Iniciativas de museus digitais</td>
+                <td>Preservação e acesso remoto a coleções.</td>
+              </tr>
+              <tr>
+                <td>2018</td>
+                <td>Revisão de acervos</td>
+                <td>Reavaliação de políticas de classificação e curadoria.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="acervo" class="mb-5">
+        <h2>Acervo (amostra)</h2>
+        <p>
+          Imagens e documentos históricos selecionados para exemplificar tipos
+          de registro que merecem preservação.
+        </p>
+        <div class="gallery row g-3">
+          <div class="col-6 col-md-4">
+            <img
+              src="img/documento-histórico.webp"
+              alt="Registro 1"
+              class="img-fluid rounded gallery-item"
+              data-bs-toggle="modal"
+              data-bs-target="#imgModal"
+              data-src="img/documento-histórico.webp"
+            />
+            <p class="small mt-1">Documento histórico</p>
+          </div>
+          <div class="col-6 col-md-4">
+            <img
+              src="img/retrato-memoria-visual.jpg"
+              alt="Registro 2"
+              class="img-fluid rounded gallery-item"
+              data-bs-toggle="modal"
+              data-bs-target="#imgModal"
+              data-src="img/retrato-memoria-visual.jpg"
+            />
+            <p class="small mt-1">Retrato e memória visual</p>
+          </div>
+          <div class="col-6 col-md-4">
+            <img
+              src="img/registro-audio-visual.jpg"
+              alt="Registro 3"
+              class="img-fluid rounded gallery-item"
+              data-bs-toggle="modal"
+              data-bs-target="#imgModal"
+              data-src="img/registro-audio-visual.jpg"
+            />
+            <p class="small mt-1">Registro audiovisual</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="museu" class="mb-5">
+        <h2>Museu Virtual</h2>
+        <p>Visite o Museu Afro Digital:</p>
+        <div class="ratio ratio-16x9 mb-3">
+          <iframe
+            src="https://museuafrodigital.ufba.br/"
+            title="Museu Afro Digital"
+            loading="lazy"
+          ></iframe>
+        </div>
+        <p class="small">
+          Se o site não carregar em iframe, abra-o em nova aba:
+          <a
+            href="https://museuafrodigital.ufba.br/"
+            target="_blank"
+            rel="noopener"
+            >museuafrodigital.ufba.br</a
+          >
+        </p>
+      </section>
+
+      <section id="recursos" class="mb-5">
+        <h2>Recursos e leitura</h2>
+        <ul>
+          <li>
+            <a href="https://museuafrodigital.ufba.br/" target="_blank"
+              >Museu Afro Digital - UFBA</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.planalto.gov.br/ccivil_03/Leis/2003/L10.639.htm"
+              target="_blank"
+              >Lei nº 10.639/2003 (texto)</a
+            >
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="bg-dark text-white py-3">
+      <div class="container text-center small">
+        © Museu Afro — Projeto autoral. Conteúdos inspirados no Museu Afro
+        Digital (UFBA) e na Lei 10.639/2003.
+      </div>
+    </footer>
+
+    <!-- Modal para ampliar imagens -->
+    <div class="modal fade" id="imgModal" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content bg-transparent border-0">
+          <div class="modal-body p-0">
+            <img
+              src=""
+              id="modalImg"
+              class="img-fluid rounded shadow"
+              alt="Ampliação"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
